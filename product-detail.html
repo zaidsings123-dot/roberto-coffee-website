@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roberto Classic — Roberto Coffee</title>
+    <meta name="description" content="Roberto Classic — Medium Dark Roast. Rich notes of caramel and dark chocolate." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="product-detail.css" />
+    <link rel="stylesheet" href="cart.css" />
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+        <div class="nav-shimmer"></div>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Roberto</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#offer">Offer</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="index.html#reviews">Pages</a></li>
+            </ul>
+            <a href="product.html" class="btn-order-nav">Order Now</a>
+        </div>
+    </nav>
+
+    <!-- ========== BREADCRUMB ========== -->
+    <div class="pd-breadcrumb">
+        <div class="pd-breadcrumb-inner">
+            <a href="index.html">Home</a> <span class="sep">›</span>
+            <a href="product.html">Products</a> <span class="sep">›</span>
+            <span class="current">Roberto Classic</span>
+        </div>
+        <a href="product.html" class="back-link">← Back to Products</a>
+    </div>
+
+    <!-- ========== MAIN PRODUCT AREA ========== -->
+    <section class="pd-main">
+        <div class="pd-grid">
+
+            <!-- LEFT: IMAGE GALLERY -->
+            <div class="pd-gallery">
+                <div class="pd-main-img-box">
+                    <!-- floating beans -->
+                    <div class="pd-bean pd-bean-1"></div>
+                    <div class="pd-bean pd-bean-2"></div>
+                    <div class="pd-bean pd-bean-3"></div>
+                    <div class="pd-bean pd-bean-4"></div>
+                    <div class="pd-bean pd-bean-5"></div>
+                    <div class="pd-bean pd-bean-6"></div>
+                    <div class="pd-bean pd-bean-7"></div>
+                    <div class="pd-bean pd-bean-8"></div>
+                    <div class="pd-ambient-glow"></div>
+                    <img src="product1.png" alt="Roberto Classic" class="pd-hero-img" id="pdMainImg" />
+                </div>
+                <div class="pd-thumbs">
+                    <button class="pd-thumb active" data-src="product1.png"><img src="product1.png"
+                            alt="View 1" /></button>
+                    <button class="pd-thumb" data-src="detail-thumb2.png"><img src="detail-thumb2.png"
+                            alt="View 2" /></button>
+                    <button class="pd-thumb" data-src="detail-thumb3.png"><img src="detail-thumb3.png"
+                            alt="View 3" /></button>
+                    <button class="pd-thumb" data-src="detail-thumb4.png"><img src="detail-thumb4.png"
+                            alt="View 4" /></button>
+                </div>
+            </div>
+
+            <!-- RIGHT: PRODUCT INFO -->
+            <div class="pd-info">
+                <span class="pd-roast-badge anim-slideDown">MEDIUM DARK ROAST</span>
+                <h1 class="pd-name anim-fadeUp" style="--d:.1s">Roberto Classic</h1>
+
+                <div class="pd-rating anim-fadeLeft" style="--d:.2s">
+                    <span class="pd-stars">★★★★<span class="half">★</span></span>
+                    <a href="#pd-reviews" class="pd-review-link">123 reviews</a>
+                </div>
+
+                <div class="pd-price-row anim-fadeUp" style="--d:.3s">
+                    <span class="pd-price" id="pdPrice">₹ 490</span>
+                </div>
+
+                <p class="pd-desc anim-fadeUp" style="--d:.4s">Ideal for those who savour a strong and full-bodied cup.
+                    Crafted from handpicked Arabica beans with rich notes of caramel, dark chocolate and a buttery
+                    smooth finish. Perfect for espresso or moka pot brew.</p>
+
+                <!-- TASTING NOTES -->
+                <div class="pd-section anim-fadeUp" style="--d:.45s">
+                    <span class="pd-label">TASTING NOTES</span>
+                    <div class="pd-tastes">
+                        <div class="pd-taste-item" style="--td:.5s">
+                            <div class="pd-taste-icon">🍯</div>
+                            <span>Honey</span>
+                        </div>
+                        <div class="pd-taste-item" style="--td:.62s">
+                            <div class="pd-taste-icon">🌾</div>
+                            <span>Sugarcane</span>
+                        </div>
+                        <div class="pd-taste-item" style="--td:.74s">
+                            <div class="pd-taste-icon">🍫</div>
+                            <span>Dark Choc</span>
+                        </div>
+                        <div class="pd-taste-item" style="--td:.86s">
+                            <div class="pd-taste-icon">🍮</div>
+                            <span>Caramel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PACK TYPE -->
+                <div class="pd-section">
+                    <span class="pd-label">PACK</span>
+                    <div class="pd-pills" id="packPills">
+                        <button class="pd-pill active" data-value="pouch">Pouch</button>
+                        <button class="pd-pill" data-value="tin">Tin</button>
+                    </div>
+                </div>
+
+                <!-- SIZE -->
+                <div class="pd-section">
+                    <span class="pd-label">SIZE</span>
+                    <div class="pd-pills" id="sizePills">
+                        <button class="pd-pill active" data-value="250" data-price="490">250 gms</button>
+                        <button class="pd-pill" data-value="500" data-price="890">500 gms</button>
+                        <button class="pd-pill" data-value="1000" data-price="1690">1 kg</button>
+                    </div>
+                </div>
+
+                <!-- GRIND SIZE -->
+                <div class="pd-section">
+                    <span class="pd-label">GRIND SIZE</span>
+                    <div class="pd-pills pd-pills-wrap" id="grindPills">
+                        <button class="pd-pill active" data-value="whole">Whole Beans</button>
+                        <button class="pd-pill" data-value="vfine">Very Fine</button>
+                        <button class="pd-pill" data-value="fine">Fine</button>
+                        <button class="pd-pill" data-value="medium">Medium</button>
+                        <button class="pd-pill" data-value="coarse">Coarse</button>
+                    </div>
+                    <div class="grind-guide">
+                        <div class="grind-dot grind-1"></div>
+                        <div class="grind-dot grind-2"></div>
+                        <div class="grind-dot grind-3"></div>
+                        <div class="grind-dot grind-4"></div>
+                        <div class="grind-dot grind-5"></div>
+                        <span class="grind-label-l">Fine</span>
+                        <span class="grind-label-r">Coarse</span>
+                    </div>
+                </div>
+
+                <!-- QUANTITY -->
+                <div class="pd-section">
+                    <span class="pd-label">QUANTITY</span>
+                    <div class="pd-qty-row">
+                        <button class="pd-qty-btn" id="qtyMinus">−</button>
+                        <span class="pd-qty-num" id="qtyNum">1</span>
+                        <button class="pd-qty-btn" id="qtyPlus">+</button>
+                    </div>
+                </div>
+
+                <!-- ADD TO CART -->
+                <button class="pd-add-cart" id="addCartBtn">ADD TO CART</button>
+
+                <div class="pd-ship-row">🚚 Ships in 4–5 days</div>
+
+                <div class="pd-certs">
+                    <span class="pd-cert">🌿 100% Organic</span>
+                    <span class="pd-cert">☕ Arabica</span>
+                    <span class="pd-cert">♻️ Eco Packed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== KNOW YOUR COFFEE ========== -->
+    <section class="pd-know">
+        <div class="pd-know-grid">
+            <div class="pd-know-text fade-in">
+                <h2>Know Your Coffee</h2>
+                <p class="pd-know-sub">Roberto Classic is 100% Arabica</p>
+                <p>Our Classic blend is sourced from high-altitude plantations in Chikmagalur, India. The beans are
+                    handpicked at peak ripeness, ensuring only the finest cherries are selected. Each batch is
+                    micro-roasted to a medium-dark profile, unlocking deep caramel sweetness with a clean, chocolatey
+                    finish.</p>
+                <p>The natural processing method allows the bean to dry inside the cherry, developing complex fruity
+                    notes that complement the rich base. The result is a well-balanced cup with a smooth, full body and
+                    a lingering sweetness that makes every sip memorable.</p>
+                <div class="pd-process-tabs">
+                    <button class="pd-proc-tab active" data-tab="natural">Natural</button>
+                    <button class="pd-proc-tab" data-tab="honey">Honey</button>
+                    <button class="pd-proc-tab" data-tab="washed">Washed</button>
+                </div>
+                <div class="pd-proc-content" id="procContent">
+                    <p data-tab-content="natural" class="active">Natural process: The cherries are dried whole under the
+                        sun for 15–20 days. This produces a sweet, fruity, full-bodied cup with notes of dried fruit and
+                        honey.</p>
+                    <p data-tab-content="honey">Honey process: The skin is removed but the mucilage (honey) is left on
+                        during drying. This creates a balanced cup with moderate sweetness and clean acidity.</p>
+                    <p data-tab-content="washed">Washed process: Both skin and mucilage are fully removed before drying.
+                        This produces a bright, clean cup with pronounced acidity and floral notes.</p>
+                </div>
+            </div>
+            <div class="pd-know-card fade-in">
+                <div class="pd-terroir-card">
+                    <div class="pd-terroir-badge">TERROIR</div>
+                    <div class="pd-altitude">
+                        <span class="pd-alt-num">3545 – 4215</span>
+                        <span class="pd-alt-unit">feet altitude</span>
+                    </div>
+                    <div class="pd-terroir-details">
+                        <div class="pd-terroir-row"><strong>Origin</strong><span>Chikmagalur, India</span></div>
+                        <div class="pd-terroir-row"><strong>Variety</strong><span>SL-795 Arabica</span></div>
+                        <div class="pd-terroir-row"><strong>Process</strong><span>Natural Dry</span></div>
+                        <div class="pd-terroir-row"><strong>Harvest</strong><span>Dec – Mar</span></div>
+                        <div class="pd-terroir-row"><strong>Roast</strong><span>Medium Dark</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GRIND GUIDE ========== -->
+    <section class="pd-grind-section">
+        <h2 class="fade-in">Picking the best grind for your brew</h2>
+        <div class="pd-grind-cards">
+            <div class="pd-grind-card fade-in" style="--gd:0s">
+                <div class="grind-vis gv-1"></div>
+                <h4>Extra Fine</h4>
+                <p>Turkish Ibrik</p>
+            </div>
+            <div class="pd-grind-card fade-in" style="--gd:.1s">
+                <div class="grind-vis gv-2"></div>
+                <h4>Fine</h4>
+                <p>Espresso, Moka Pot</p>
+            </div>
+            <div class="pd-grind-card fade-in" style="--gd:.2s">
+                <div class="grind-vis gv-3"></div>
+                <h4>Medium</h4>
+                <p>Drip, Pour Over</p>
+            </div>
+            <div class="pd-grind-card fade-in" style="--gd:.3s">
+                <div class="grind-vis gv-4"></div>
+                <h4>Medium-Coarse</h4>
+                <p>Chemex, Clever Dripper</p>
+            </div>
+            <div class="pd-grind-card fade-in" style="--gd:.4s">
+                <div class="grind-vis gv-5"></div>
+                <h4>Coarse</h4>
+                <p>French Press, Cold Brew</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CUSTOMER REVIEWS ========== -->
+    <section class="pd-reviews" id="pd-reviews">
+        <div class="pd-reviews-inner">
+            <h2 class="fade-in">Customer Reviews</h2>
+            <div class="pd-rating-summary fade-in">
+                <div class="pd-rating-big">
+                    <span class="pd-big-num">4.5</span>
+                    <span class="pd-big-stars">★★★★<span class="half">★</span></span>
+                    <span class="pd-big-count">Based on 123 reviews</span>
+                </div>
+                <div class="pd-rating-bars">
+                    <div class="pd-bar-row"><span>5★</span>
+                        <div class="pd-bar">
+                            <div class="pd-bar-fill" style="--bw:72%"></div>
+                        </div><span>72%</span>
+                    </div>
+                    <div class="pd-bar-row"><span>4★</span>
+                        <div class="pd-bar">
+                            <div class="pd-bar-fill" style="--bw:18%"></div>
+                        </div><span>18%</span>
+                    </div>
+                    <div class="pd-bar-row"><span>3★</span>
+                        <div class="pd-bar">
+                            <div class="pd-bar-fill" style="--bw:7%"></div>
+                        </div><span>7%</span>
+                    </div>
+                    <div class="pd-bar-row"><span>2★</span>
+                        <div class="pd-bar">
+                            <div class="pd-bar-fill" style="--bw:2%"></div>
+                        </div><span>2%</span>
+                    </div>
+                    <div class="pd-bar-row"><span>1★</span>
+                        <div class="pd-bar">
+                            <div class="pd-bar-fill" style="--bw:1%"></div>
+                        </div><span>1%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pd-reviews-grid">
+                <div class="pd-rev-card fade-in" style="--rd:0s">
+                    <span class="pd-rev-quote">"</span>
+                    <p>Absolutely love this blend! The caramel notes are beautiful and it makes the perfect morning cup.
+                        Will definitely reorder.</p>
+                    <div class="pd-rev-stars">★★★★★</div>
+                    <strong>Priya Sharma</strong>
+                    <small>Verified Buyer</small>
+                </div>
+                <div class="pd-rev-card fade-in" style="--rd:.15s">
+                    <span class="pd-rev-quote">"</span>
+                    <p>Best coffee I've had in a long time. The aroma fills the entire room when you open the bag.
+                        Smooth and rich without bitterness.</p>
+                    <div class="pd-rev-stars">★★★★★</div>
+                    <strong>Arjun Menon</strong>
+                    <small>Verified Buyer</small>
+                </div>
+                <div class="pd-rev-card fade-in" style="--rd:.3s">
+                    <span class="pd-rev-quote">"</span>
+                    <p>Great for espresso. Bold but not overwhelming. The chocolate finish is genuinely there, not just
+                        marketing. Impressive quality.</p>
+                    <div class="pd-rev-stars">★★★★<span class="half">★</span></div>
+                    <strong>Meera Kapoor</strong>
+                    <small>Verified Buyer</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="pd-faq">
+        <div class="pd-faq-inner">
+            <h2 class="fade-in">Frequently Asked Questions</h2>
+            <div class="pd-faq-list fade-in">
+                <div class="pd-faq-item">
+                    <button class="pd-faq-q">Can I brew Roberto at home using manual methods? <span
+                            class="pd-faq-icon">+</span></button>
+                    <div class="pd-faq-a">
+                        <p>Absolutely! Roberto Classic works beautifully with pour-over, French press, AeroPress, and
+                            moka pot. We recommend a medium grind for pour-over and a fine grind for espresso machines.
+                            Each bag includes a QR code linking to our brew guides.</p>
+                    </div>
+                </div>
+                <div class="pd-faq-item">
+                    <button class="pd-faq-q">What makes Roberto packaging unique? <span
+                            class="pd-faq-icon">+</span></button>
+                    <div class="pd-faq-a">
+                        <p>Our pouches are made from plant-based compostable materials with a one-way degassing valve to
+                            keep your coffee fresh. The tin option is infinitely recyclable and airtight, designed to
+                            sit beautifully on your kitchen shelf.</p>
+                    </div>
+                </div>
+                <div class="pd-faq-item">
+                    <button class="pd-faq-q">How is Roberto Classic roasted? <span class="pd-faq-icon">+</span></button>
+                    <div class="pd-faq-a">
+                        <p>We micro-roast in small 15kg batches using a Probat drum roaster. The Classic profile hits
+                            first crack +30 seconds, developing deep caramel sweetness while preserving the natural
+                            chocolate notes of the bean.</p>
+                    </div>
+                </div>
+                <div class="pd-faq-item">
+                    <button class="pd-faq-q">How should I store Roberto for optimum taste? <span
+                            class="pd-faq-icon">+</span></button>
+                    <div class="pd-faq-a">
+                        <p>Store in a cool, dry place away from direct sunlight. Once opened, consume within 3 weeks for
+                            peak freshness. Our tin packaging provides excellent protection. Avoid refrigerating as
+                            moisture can degrade the flavour.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Roberto</a>
+                <p>Handcrafted with passion. Every bean, every cup — made just for you.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#offer">Offer</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="index.html#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="5" />
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roberto. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="product-detail.js"></script>
+    <script src="cart.js"></script>
+</body>
+
+</html>

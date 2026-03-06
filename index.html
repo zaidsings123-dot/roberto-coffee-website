@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roberto — Handcrafted Coffee</title>
+    <meta name="description"
+        content="Roberto — Experience natural handmade coffee crafted with love. Explore our organic, healthy, and energizing blends." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cart.css" />
+</head>
+
+<body>
+
+    <!-- ========== SCROLL PROGRESS RIVER ========== -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="scroll-track"></div>
+        <div class="scroll-fill" id="scrollFill"></div>
+        <div class="scroll-dot" id="scrollDot">
+            <span class="scroll-dot-inner"></span>
+        </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+        <div class="nav-shimmer"></div>
+        <div class="nav-container">
+            <a href="#" class="logo">Roberto</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#offer">Offer</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#reviews">Pages</a></li>
+            </ul>
+            <a href="#products" class="btn-order-nav">Order Now</a>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hf_20260305_232257_8341ccf2-7750-48ab-b920-8b2cc5b4d0fd.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-text fade-in" data-parallax="-0.15">
+                <h1>Natural Hand Make<br /><span class="accent">Roberto</span> Coffee</h1>
+                <p>Discover the art of naturally handcrafted coffee. Every sip tells a story of passion, premium beans,
+                    and perfection — brewed just for you.</p>
+                <a href="#products" class="btn-order">Order Now</a>
+            </div>
+        </div>
+        <!-- decorative wave -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#C8860A" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== MARQUEE TICKER ========== -->
+    <div class="marquee-strip">
+        <div class="marquee-row marquee-left">
+            <div class="marquee-content">
+                <span>☕ HANDCRAFTED COFFEE &nbsp;•&nbsp; 🌿 ORGANIC BEANS &nbsp;•&nbsp; ⚡ ENERGIZING BLENDS
+                    &nbsp;•&nbsp; ✨ FRESH DAILY &nbsp;•&nbsp; 🍫 RICH FLAVORS &nbsp;•&nbsp; ❤️ MADE WITH LOVE
+                    &nbsp;•&nbsp;</span>
+                <span>☕ HANDCRAFTED COFFEE &nbsp;•&nbsp; 🌿 ORGANIC BEANS &nbsp;•&nbsp; ⚡ ENERGIZING BLENDS
+                    &nbsp;•&nbsp; ✨ FRESH DAILY &nbsp;•&nbsp; 🍫 RICH FLAVORS &nbsp;•&nbsp; ❤️ MADE WITH LOVE
+                    &nbsp;•&nbsp;</span>
+            </div>
+        </div>
+        <div class="marquee-row marquee-right">
+            <div class="marquee-content">
+                <span>☕ HANDCRAFTED COFFEE &nbsp;•&nbsp; 🌿 ORGANIC BEANS &nbsp;•&nbsp; ⚡ ENERGIZING BLENDS
+                    &nbsp;•&nbsp; ✨ FRESH DAILY &nbsp;•&nbsp; 🍫 RICH FLAVORS &nbsp;•&nbsp; ❤️ MADE WITH LOVE
+                    &nbsp;•&nbsp;</span>
+                <span>☕ HANDCRAFTED COFFEE &nbsp;•&nbsp; 🌿 ORGANIC BEANS &nbsp;•&nbsp; ⚡ ENERGIZING BLENDS
+                    &nbsp;•&nbsp; ✨ FRESH DAILY &nbsp;•&nbsp; 🍫 RICH FLAVORS &nbsp;•&nbsp; ❤️ MADE WITH LOVE
+                    &nbsp;•&nbsp;</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== TAGLINE STRIP ========== -->
+    <section id="offer" class="tagline">
+        <div class="tagline-inner">
+            <p class="reveal-clip" data-parallax="0.08">"Enjoy your break time with friends and <em>Roberto coffee</em>"
+            </p>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C240,100 480,0 720,50 C960,100 1200,20 1440,40 L1440,100 L0,100 Z" fill="#FFF8EE" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== NEW TO Roberto ========== -->
+    <section class="new-to-Roberto">
+        <div class="ntd-container">
+            <div class="ntd-left fade-in">
+                <div class="ntd-img-wrap">
+                    <div class="leaf leaf-1"></div>
+                    <div class="leaf leaf-2"></div>
+                    <div class="leaf leaf-3"></div>
+                    <img src="hand-coffee.png" alt="Hand presenting Roberto coffee" class="ntd-img" />
+                </div>
+            </div>
+            <div class="ntd-right fade-in">
+                <h2>New to<br /><strong>Roberto Coffee?</strong></h2>
+                <p>Drinking specialty coffee and tasting its nuances can actually develop your palate! Roberto coffee is
+                    crafted from the finest handpicked beans. Pure Arabica with a rare aromatic profile, each selection
+                    makes for a smooth, well-balanced cup. You are invited to slow down and savour the notes of caramel,
+                    vanilla, chocolate and spice — brewed just for you!</p>
+                <div class="ntd-links">
+                    <a href="#products" class="ntd-link">Match me a cup <span>→</span></a>
+                    <a href="#products" class="ntd-link">Learn to brew <span>→</span></a>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,50 C180,0 360,80 540,40 C720,0 900,70 1080,50 C1260,30 1350,80 1440,50 L1440,100 L0,100 Z"
+                    fill="#FFF8EE" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES ROW ========== -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-item feat-reveal" data-feat-delay="0">
+                <div class="feature-icon" data-parallax="0.05">🌿</div>
+                <span>Organic</span>
+            </div>
+            <div class="feature-item feat-reveal" data-feat-delay="0.15">
+                <div class="feature-icon" data-parallax="-0.05">❤️</div>
+                <span>Healthy</span>
+            </div>
+            <div class="feature-item feat-reveal" data-feat-delay="0.3">
+                <div class="feature-icon" data-parallax="0.07">⚡</div>
+                <span>Energetic</span>
+            </div>
+            <div class="feature-item feat-reveal" data-feat-delay="0.45">
+                <div class="feature-icon" data-parallax="-0.07">✨</div>
+                <span>Fresh</span>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,30 C320,90 640,10 960,50 C1120,70 1280,20 1440,30 L1440,100 L0,100 Z" fill="#FFF8EE" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== OUR PRODUCTS ========== -->
+    <section class="our-products" id="products">
+        <div class="op-header fade-in">
+            <h2>Our Products</h2>
+            <p>Handcrafted with love, brewed to perfection</p>
+        </div>
+        <div class="op-grid">
+            <div class="op-card fade-in" style="--card-delay:0s">
+                <div class="op-img-area op-bg-1">
+                    <div class="op-glow op-glow-1"></div>
+                    <img src="product1.png" alt="Roberto Classic" class="op-product-img op-float-1" />
+                    <span class="roast-badge">MEDIUM DARK ROAST</span>
+                </div>
+                <div class="op-content">
+                    <div class="op-row-top">
+                        <h3>Roberto Classic</h3>
+                        <span class="op-price">₹ 490</span>
+                    </div>
+                    <div class="op-rating">
+                        <span class="op-stars">★★★★<span class="half-star">★</span></span>
+                        <span class="op-reviews">123 reviews</span>
+                    </div>
+                    <p class="op-desc">Ideal for those who savour a strong and full-bodied cup. Rich notes of caramel
+                        and dark chocolate brewed to perfection...</p>
+                    <div class="op-flavors">
+                        <span class="flavor-dot" style="background:#5C3317;"></span>
+                        <span class="flavor-dot" style="background:#8B5E3C;"></span>
+                        <span class="flavor-dot" style="background:#1a1a1a;"></span>
+                        <span class="flavor-dot" style="background:#D4920F;"></span>
+                    </div>
+                    <a href="product-detail.html?product=classic" class="op-buy-btn">QUICK BUY</a>
+                </div>
+            </div>
+
+            <div class="op-card fade-in" style="--card-delay:0.12s">
+                <div class="op-img-area op-bg-2">
+                    <div class="op-glow op-glow-2"></div>
+                    <img src="product2.png" alt="Roberto Signature" class="op-product-img op-float-2" />
+                    <span class="roast-badge">MEDIUM ROAST</span>
+                </div>
+                <div class="op-content">
+                    <div class="op-row-top">
+                        <h3>Roberto Signature</h3>
+                        <span class="op-price">₹ 540</span>
+                    </div>
+                    <div class="op-rating">
+                        <span class="op-stars">★★★★<span class="half-star">★</span></span>
+                        <span class="op-reviews">97 reviews</span>
+                    </div>
+                    <p class="op-desc">Symbolises the aromatic balance that defines our finest coffees. Smooth,
+                        well-rounded with hints of vanilla and spice...</p>
+                    <div class="op-flavors">
+                        <span class="flavor-dot" style="background:#2d6a30;"></span>
+                        <span class="flavor-dot" style="background:#c0392b;"></span>
+                        <span class="flavor-dot" style="background:#1a1a1a;"></span>
+                        <span class="flavor-dot" style="background:#5C3317;"></span>
+                    </div>
+                    <a href="product-detail.html?product=signature" class="op-buy-btn">QUICK BUY</a>
+                </div>
+            </div>
+
+            <div class="op-card fade-in" style="--card-delay:0.24s">
+                <div class="op-img-area op-bg-3">
+                    <div class="op-glow op-glow-3"></div>
+                    <img src="product3.png" alt="Roberto Reserve" class="op-product-img op-float-3" />
+                    <span class="roast-badge">SIGNATURE BLEND</span>
+                </div>
+                <div class="op-content">
+                    <div class="op-row-top">
+                        <h3>Roberto Reserve</h3>
+                        <span class="op-price">₹ 630</span>
+                    </div>
+                    <div class="op-rating">
+                        <span class="op-stars">★★★★<span class="half-star">★</span></span>
+                        <span class="op-reviews">59 reviews</span>
+                    </div>
+                    <p class="op-desc">Rich, mellow and intensely aromatic. A generous body with wholesome notes of
+                        berry, chocolate and a fruity finish...</p>
+                    <div class="op-flavors">
+                        <span class="flavor-dot" style="background:#5C3317;"></span>
+                        <span class="flavor-dot" style="background:#e8c020;"></span>
+                        <span class="flavor-dot" style="background:#6a3d9a;"></span>
+                        <span class="flavor-dot" style="background:#c0392b;"></span>
+                    </div>
+                    <a href="product-detail.html?product=reserve" class="op-buy-btn">QUICK BUY</a>
+                </div>
+            </div>
+
+            <div class="op-card fade-in" style="--card-delay:0.36s">
+                <div class="op-img-area op-bg-1" style="background:#1a1a1a;">
+                    <div class="op-glow op-glow-1"></div>
+                    <img src="product4.png" alt="Roberto Espresso Forte" class="op-product-img op-float-1" />
+                    <span class="roast-badge">DARK ROAST</span>
+                </div>
+                <div class="op-content">
+                    <div class="op-row-top">
+                        <h3>Roberto Espresso Forte</h3>
+                        <span class="op-price">₹ 580</span>
+                    </div>
+                    <div class="op-rating">
+                        <span class="op-stars">★★★★<span class="half-star">★</span></span>
+                        <span class="op-reviews">84 reviews</span>
+                    </div>
+                    <p class="op-desc">An intensely bold espresso roast with deep smoky undertones. Pure intensity
+                        in every concentrated shot...</p>
+                    <div class="op-flavors">
+                        <span class="flavor-dot" style="background:#1a1a1a;"></span>
+                        <span class="flavor-dot" style="background:#5C3317;"></span>
+                        <span class="flavor-dot" style="background:#8B5E3C;"></span>
+                        <span class="flavor-dot" style="background:#D4920F;"></span>
+                    </div>
+                    <a href="product-detail.html?product=espresso" class="op-buy-btn">QUICK BUY</a>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path
+                    d="M0,50 C200,90 400,10 600,40 C800,70 1000,20 1200,50 C1320,65 1380,30 1440,50 L1440,100 L0,100 Z"
+                    fill="#3D1F0A" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== REVIEWS ========== -->
+    <section id="reviews" class="reviews">
+        <div class="section-header fade-in">
+            <h2>Review from Client</h2>
+            <p>What our beloved customers are saying about us.</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card fade-in" data-review-dir="left">
+                <span class="quote-mark">"</span>
+                <p class="review-text">The ambiance is absolutely stunning and the coffee is out of this world. Roberto
+                    has become my go-to spot for weekend mornings. Every cup feels like a warm hug!</p>
+                <div class="stars">★★★★★</div>
+                <div class="reviewer">
+                    <div class="avatar" style="background:#D4920F;">S</div>
+                    <div>
+                        <strong>Sarah Mitchell</strong>
+                        <small>Regular Customer</small>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card fade-in" data-review-dir="right">
+                <span class="quote-mark">"</span>
+                <p class="review-text">Best lava cake I've ever tasted — paired with their signature espresso, it's pure
+                    heaven. The staff is incredibly friendly and the atmosphere is cozy.</p>
+                <div class="stars">★★★★★</div>
+                <div class="reviewer">
+                    <div class="avatar" style="background:#C8860A;">J</div>
+                    <div>
+                        <strong>James Carter</strong>
+                        <small>Food Blogger</small>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card fade-in" data-review-dir="left">
+                <span class="quote-mark">"</span>
+                <p class="review-text">I bring all my friends here. The waffles are incredible, and their organic coffee
+                    options are a huge plus. Five stars isn't enough for Roberto!</p>
+                <div class="stars">★★★★★</div>
+                <div class="reviewer">
+                    <div class="avatar" style="background:#E8A020;">E</div>
+                    <div>
+                        <strong>Emily Zhang</strong>
+                        <small>Coffee Enthusiast</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 720,10 1080,50 C1260,70 1350,20 1440,40 L1440,100 L0,100 Z" fill="#2a1508" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">Roberto</a>
+                <p>Handcrafted with passion. Every bean, every cup — made just for you.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#offer">Offer</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="5" />
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roberto. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+
+</html>

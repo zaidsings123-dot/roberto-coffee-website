@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roberto — Our Products</title>
+    <meta name="description"
+        content="Explore Roberto's premium handcrafted coffee collection. From bold espresso roasts to smooth signature blends." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="product.css" />
+    <link rel="stylesheet" href="cart.css" />
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+        <div class="nav-shimmer"></div>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Roberto</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#offer">Offer</a></li>
+                <li><a href="product.html" class="active-link">Products</a></li>
+                <li><a href="index.html#reviews">Reviews</a></li>
+            </ul>
+            <a href="#shop" class="btn-order-nav">Shop Now</a>
+        </div>
+    </nav>
+
+    <!-- ========== PRODUCT HERO BANNER ========== -->
+    <section class="product-hero">
+        <img src="product-banner.png" alt="Roberto Coffee Collection" class="product-hero-bg" />
+        <div class="product-hero-overlay"></div>
+        <div class="product-hero-content fade-in">
+            <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Products</p>
+            <h1>Our <span class="accent">Collection</span></h1>
+            <p class="product-hero-sub">Handpicked beans. Artisan roasts. Every cup tells a story.</p>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,50 C360,100 720,10 1080,60 C1260,80 1350,30 1440,50 L1440,100 L0,100 Z" fill="#FFF8EE" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== CATEGORY FILTER ========== -->
+    <section class="product-filters" id="shop">
+        <div class="filter-container fade-in">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All Products</button>
+                <button class="filter-tab" data-filter="roast">Roast Blends</button>
+                <button class="filter-tab" data-filter="specialty">Specialty</button>
+                <button class="filter-tab" data-filter="cold">Cold Brew</button>
+            </div>
+            <div class="filter-info">
+                <span class="product-count">Showing <strong>6</strong> products</span>
+                <select class="sort-select" id="sortSelect">
+                    <option value="featured">Sort: Featured</option>
+                    <option value="price-low">Price: Low → High</option>
+                    <option value="price-high">Price: High → Low</option>
+                    <option value="rating">Best Rated</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCT GRID ========== -->
+    <section class="product-shop">
+        <div class="shop-grid">
+
+            <!-- Product 1 -->
+            <div class="shop-card fade-in" data-category="roast" data-price="490" data-rating="4.5"
+                style="--card-delay:0s">
+                <div class="shop-card-img" style="background:#D4920F;">
+                    <img src="product1.png" alt="Roberto Classic" class="shop-img shop-float"
+                        style="animation-duration:3.5s" />
+                    <span class="card-badge">BESTSELLER</span>
+                    <span class="roast-badge">MEDIUM DARK ROAST</span>
+                    <div class="shop-card-glow"></div>
+                    <a href="product-detail.html?product=classic" class="quick-view-btn">Quick View</a>
+                </div>
+                <div class="shop-card-body">
+                    <div class="shop-card-top">
+                        <h3>Roberto Classic</h3>
+                        <div class="shop-card-rating">
+                            <span class="stars-small">★★★★<span style="opacity:.4">★</span></span>
+                            <span class="rating-count">(123)</span>
+                        </div>
+                    </div>
+                    <p class="shop-card-desc">Ideal for those who savour a strong and full-bodied cup. Rich notes of
+                        caramel and dark chocolate with a smooth, lingering finish that warms from the inside out.</p>
+                    <div class="shop-card-tags">
+                        <span class="tag">Caramel</span>
+                        <span class="tag">Dark Chocolate</span>
+                        <span class="tag">Bold</span>
+                    </div>
+                    <div class="shop-card-bottom">
+                        <div class="price-block">
+                            <span class="shop-price">₹ 490</span>
+                            <span class="shop-weight">250g</span>
+                        </div>
+                        <a href="product-detail.html?product=classic" class="add-cart-btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="shop-card fade-in" data-category="roast" data-price="540" data-rating="4.5"
+                style="--card-delay:0.1s">
+                <div class="shop-card-img" style="background:#C17A2E;">
+                    <img src="product2.png" alt="Roberto Signature" class="shop-img shop-float"
+                        style="animation-duration:4.2s;animation-delay:.5s" />
+                    <span class="roast-badge">MEDIUM ROAST</span>
+                    <div class="shop-card-glow"></div>
+                    <a href="product-detail.html?product=signature" class="quick-view-btn">Quick View</a>
+                </div>
+                <div class="shop-card-body">
+                    <div class="shop-card-top">
+                        <h3>Roberto Signature</h3>
+                        <div class="shop-card-rating">
+                            <span class="stars-small">★★★★<span style="opacity:.4">★</span></span>
+                            <span class="rating-count">(97)</span>
+                        </div>
+                    </div>
+                    <p class="shop-card-desc">Symbolises the aromatic balance that defines our finest coffees. Smooth,
+                        well-rounded with hints of vanilla and spice that dance on the palate with each sip.</p>
+                    <div class="shop-card-tags">
+                        <span class="tag">Vanilla</span>
+                        <span class="tag">Spice</span>
+                        <span class="tag">Smooth</span>
+                    </div>
+                    <div class="shop-card-bottom">
+                        <div class="price-block">
+                            <span class="shop-price">₹ 540</span>
+                            <span class="shop-weight">250g</span>
+                        </div>
+                        <a href="product-detail.html?product=signature" class="add-cart-btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="shop-card fade-in" data-category="specialty" data-price="630" data-rating="4.7"
+                style="--card-delay:0.2s">
+                <div class="shop-card-img" style="background:#A0522D;">
+                    <img src="product3.png" alt="Roberto Reserve" class="shop-img shop-float"
+                        style="animation-duration:3.8s;animation-delay:1s" />
+                    <span class="card-badge badge-new">NEW</span>
+                    <span class="roast-badge">SIGNATURE BLEND</span>
+                    <div class="shop-card-glow"></div>
+                    <a href="product-detail.html?product=reserve" class="quick-view-btn">Quick View</a>
+                </div>
+                <div class="shop-card-body">
+                    <div class="shop-card-top">
+                        <h3>Roberto Reserve</h3>
+                        <div class="shop-card-rating">
+                            <span class="stars-small">★★★★★</span>
+                            <span class="rating-count">(59)</span>
+                        </div>
+                    </div>
+                    <p class="shop-card-desc">Rich, mellow and intensely aromatic. A generous body with wholesome notes
+                        of berry, chocolate and a fruity finish that lingers beautifully on the palate.</p>
+                    <div class="shop-card-tags">
+                        <span class="tag">Berry</span>
+                        <span class="tag">Chocolate</span>
+                        <span class="tag">Fruity</span>
+                    </div>
+                    <div class="shop-card-bottom">
+                        <div class="price-block">
+                            <span class="shop-price">₹ 630</span>
+                            <span class="shop-weight">250g</span>
+                        </div>
+                        <a href="product-detail.html?product=reserve" class="add-cart-btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="shop-card fade-in" data-category="roast" data-price="580" data-rating="4.6"
+                style="--card-delay:0.3s">
+                <div class="shop-card-img" style="background:#1a1a1a;">
+                    <img src="product4.png" alt="Roberto Espresso Forte" class="shop-img shop-float"
+                        style="animation-duration:3.6s;animation-delay:.3s" />
+                    <span class="roast-badge">DARK ROAST</span>
+                    <div class="shop-card-glow"></div>
+                    <a href="product-detail.html?product=espresso" class="quick-view-btn">Quick View</a>
+                </div>
+                <div class="shop-card-body">
+                    <div class="shop-card-top">
+                        <h3>Roberto Espresso Forte</h3>
+                        <div class="shop-card-rating">
+                            <span class="stars-small">★★★★<span style="opacity:.4">★</span></span>
+                            <span class="rating-count">(84)</span>
+                        </div>
+                    </div>
+                    <p class="shop-card-desc">An intensely bold espresso roast with deep smoky undertones. Crafted for
+                        espresso machines and moka pots. Pure intensity in every concentrated shot.</p>
+                    <div class="shop-card-tags">
+                        <span class="tag">Smoky</span>
+                        <span class="tag">Intense</span>
+                        <span class="tag">Espresso</span>
+                    </div>
+                    <div class="shop-card-bottom">
+                        <div class="price-block">
+                            <span class="shop-price">₹ 580</span>
+                            <span class="shop-weight">200g</span>
+                        </div>
+                        <a href="product-detail.html?product=espresso" class="add-cart-btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="shop-card fade-in" data-category="specialty" data-price="460" data-rating="4.3"
+                style="--card-delay:0.4s">
+                <div class="shop-card-img" style="background:#5a7a4a;">
+                    <img src="product5.png" alt="Roberto Decaf Harmony" class="shop-img shop-float"
+                        style="animation-duration:4s;animation-delay:.7s" />
+                    <span class="roast-badge">DECAF</span>
+                    <div class="shop-card-glow"></div>
+                    <a href="product-detail.html?product=decaf" class="quick-view-btn">Quick View</a>
+                </div>
+                <div class="shop-card-body">
+                    <div class="shop-card-top">
+                        <h3>Roberto Decaf Harmony</h3>
+                        <div class="shop-card-rating">
+                            <span class="stars-small">★★★★<span style="opacity:.4">★</span></span>
+                            <span class="rating-count">(41)</span>
+                        </div>
+                    </div>
+                    <p class="shop-card-desc">All the flavour, none of the jitters. Swiss Water processed for a clean,
+                        naturally decaffeinated cup with notes of hazelnut, toffee and a silky finish.</p>
+                    <div class="shop-card-tags">
+                        <span class="tag">Hazelnut</span>
+                        <span class="tag">Toffee</span>
+                        <span class="tag">Caffeine Free</span>
+                    </div>
+                    <div class="shop-card-bottom">
+                        <div class="price-block">
+                            <span class="shop-price">₹ 460</span>
+                            <span class="shop-weight">250g</span>
+                        </div>
+                        <a href="product-detail.html?product=decaf" class="add-cart-btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="shop-card fade-in" data-category="cold" data-price="390" data-rating="4.4"
+                style="--card-delay:0.5s">
+                <div class="shop-card-img" style="background:#2c4a5a;">
+                    <img src="product6.png" alt="Roberto Cold Press" class="shop-img shop-float"
+                        style="animation-duration:3.4s;animation-delay:1.2s" />
+                    <span class="card-badge badge-new">NEW</span>
+                    <span class="roast-badge">COLD BREW</span>
+                    <div class="shop-card-glow"></div>
+                    <a href="product-detail.html?product=coldpress" class="quick-view-btn">Quick View</a>
+                </div>
+                <div class="shop-card-body">
+                    <div class="shop-card-top">
+                        <h3>Roberto Cold Press</h3>
+                        <div class="shop-card-rating">
+                            <span class="stars-small">★★★★<span style="opacity:.4">★</span></span>
+                            <span class="rating-count">(67)</span>
+                        </div>
+                    </div>
+                    <p class="shop-card-desc">Steeped for 18 hours in cold filtered water. Ultra-smooth, low acidity
+                        concentrate with rich cocoa undertones. Perfect over ice or with your favourite milk.</p>
+                    <div class="shop-card-tags">
+                        <span class="tag">Cocoa</span>
+                        <span class="tag">Smooth</span>
+                        <span class="tag">Iced</span>
+                    </div>
+                    <div class="shop-card-bottom">
+                        <div class="price-block">
+                            <span class="shop-price">₹ 390</span>
+                            <span class="shop-weight">500ml</span>
+                        </div>
+                        <a href="product-detail.html?product=coldpress" class="add-cart-btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== FEATURES STRIP ========== -->
+    <section class="product-features-strip">
+        <div class="pf-grid fade-in">
+            <div class="pf-item">
+                <div class="pf-icon">🚚</div>
+                <h4>Free Shipping</h4>
+                <p>On orders above ₹999</p>
+            </div>
+            <div class="pf-item">
+                <div class="pf-icon">🌿</div>
+                <h4>100% Organic</h4>
+                <p>Farm to cup, naturally</p>
+            </div>
+            <div class="pf-item">
+                <div class="pf-icon">🔄</div>
+                <h4>Easy Returns</h4>
+                <p>30-day hassle-free returns</p>
+            </div>
+            <div class="pf-item">
+                <div class="pf-icon">🔒</div>
+                <h4>Secure Payment</h4>
+                <p>256-bit encrypted checkout</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER CTA ========== -->
+    <section class="newsletter-cta">
+        <div class="newsletter-container fade-in">
+            <h2>Join the <span class="accent">Roberto</span> Family</h2>
+            <p>Subscribe for exclusive blends, early access drops, and 15% off your first order.</p>
+            <form class="newsletter-form"
+                onsubmit="event.preventDefault(); this.querySelector('.nl-btn').textContent='Subscribed ✓';">
+                <input type="email" placeholder="Your email address" class="nl-input" required />
+                <button type="submit" class="nl-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Roberto</a>
+                <p>Handcrafted with passion. Every bean, every cup — made just for you.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#offer">Offer</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="index.html#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="5" />
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roberto. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+    <script src="cart.js"></script>
+</body>
+
+</html>
